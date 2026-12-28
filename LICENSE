@@ -1,0 +1,19 @@
+# License — PSD Text Effect Maker Bybill
+
+This package contains two distinct licensing scopes:
+
+## 1. Upstream Open-Source Runtime & Bundled Fonts
+- **Patchy Core Runtime** (downloaded automatically by `scripts/setup_linux.sh` from this repository's `linux-latest` release) is licensed under the **MIT License** — Copyright (c) 2026 Seth A. Robinson.
+- **Bundled Fonts (`fonts/`)** remain under their respective **Open Font Licenses (OFL)**.
+- See `THIRD_PARTY_NOTICES.md` for full third-party attribution.
+
+## 2. Commercial Skill, Scripts, Prompts & Guides
+All original components of **PSD Text Effect Maker Bybill** — including `Skill/text_effect/SKILL.md`, helper scripts in `scripts/`, documentation, and `Panduan Pembeli/` prompts — are licensed under a **Single-User Commercial End-Product License**:
+
+- **Permitted:**
+  - Use for personal or commercial production, client work, and selling finished `.psd` / preview deliverables on marketplaces.
+  - Inspect, modify, and customize locally for your own private/internal workflow.
+- **Not Permitted:**
+  - Reselling, sublicensing, rebranding, or redistributing this repository, its `Skill/`, helper `scripts/`, guides, or prompts as a standalone or competing package without written permission.
+
+Provided "as is", without warranty of any kind.

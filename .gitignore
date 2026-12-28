@@ -1,0 +1,14 @@
+# Prebuilt runtime & scratch outputs
+bin/*
+!bin/.gitkeep
+scratch/*
+!scratch/.gitkeep
+output/*
+!output/.gitkeep
+.cache/
+*.log
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
