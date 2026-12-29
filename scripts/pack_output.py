@@ -220,6 +220,12 @@ def inspect_psd_integrity(psd_path: Path) -> dict:
         errors.append(
             f"Ditemukan {len(bad_names)} layer/grup bernama tidak valid ({', '.join(bad_names[:4])}) — gunakan string nama yang valid."
         )
+    if not controllers or not embedded_uuids:
+        errors.append(
+            "PSD tidak memiliki Smart Object controller & payload embedded (lnk2) — "
+            f"ditemukan controllers={len(controllers)}, lnk2={len(embedded_uuids)}. "
+            "Kemungkinan PSD dibuat raster manual tanpa Patchy CLI (wajib addSmartObject + duplicate)."
+        )
     if has_lnk2:
         missing_payload = [
             f"{nm} (Idnt={uid})"
